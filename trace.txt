@@ -1,0 +1,4 @@
+dig @198.41.0.4 www.leeds.ac.uk +norecurse
+dig @213.248.216.1 www.leeds.ac.uk +norecurse
+dig @128.86.1.20 www.leeds.ac.uk +norecurse
+dig @129.11.21.16 www.leeds.ac.uk +norecurse
